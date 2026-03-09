@@ -1,0 +1,4 @@
+﻿  student grades.cpp
+D:\Cpp programs\iandostreams\student grades\student grades.cpp(82,9): warning C4101: 'id': unreferenced local variable
+D:\Cpp programs\iandostreams\student grades\student grades.cpp(84,12): warning C4101: 'grade': unreferenced local variable
+  student grades.vcxproj -> D:\Cpp programs\iandostreams\x64\Debug\student grades.exe
